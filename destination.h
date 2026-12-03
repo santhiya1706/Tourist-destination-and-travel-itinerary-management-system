@@ -2,6 +2,7 @@
 using namespace std;
 class destination{
     private:
+    friend class Storage;
     int days,destinationId;
     string name,location,description;
     double cost;

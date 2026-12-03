@@ -2,6 +2,7 @@
 using namespace std;
 class trip{
     private:
+    friend class Storage;
     int travelerId,destinationId,tripId;
     string startDate,endDate;
     double totalCost;

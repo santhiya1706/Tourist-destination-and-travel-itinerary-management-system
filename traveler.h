@@ -2,6 +2,7 @@
 using namespace std;
 class traveler{
     private:
+    friend class Storage;
     int age,travelerId,groupSize;
     string name,contact,preference;
     public:
