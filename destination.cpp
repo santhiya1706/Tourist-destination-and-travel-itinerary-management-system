@@ -1,3 +1,4 @@
+#include <limits>
 #include "destination.h"
 #include<iostream>
 using namespace std;
@@ -7,7 +8,7 @@ void destination::inputDetails(){
     cout<<"ENTER DESTINATION ID:";
     cin>>destinationId;
     cout<<"ENTER LOCATION";
-    cin.ignore();
+    cin.ignore(numeric_limits<streamsize>::max(), '\n');
     getline(cin,location);
     cout<<"ENTER DESCRIPTION:";
     getline(cin,description);

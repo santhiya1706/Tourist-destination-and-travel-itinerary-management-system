@@ -225,7 +225,7 @@ bool Storage::loadItineraries(Itinerary& itineraries) {
     int size;
     if (!(file >> size) || size < 0 || size > 50)
         return false;
-    itineraries.count = 0;
+    itineraries.setCount(0);
     for (int i = 0; i < size; i++) {
         Activity record;
         if (!(file >> record.actid
@@ -237,7 +237,7 @@ bool Storage::loadItineraries(Itinerary& itineraries) {
                   >> quoted(record.date)))
             return false;
         itineraries.a[itineraries.count] = record;
-        itineraries.count++;
+        itineraries.setCount(itineraries.count + 1);
     }
     file.close();
     return true;
