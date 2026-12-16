@@ -1,0 +1,66 @@
+
+=== TRAVEL ITINERARY MANAGEMENT ===
+1 Add destination  2 List destinations  3 Search destination
+4 Update destination  5 Register traveler  6 List travelers
+7 Create trip  8 List trips  9 Update trip status
+10 Add activity  11 List activities  12 Add booking
+13 List bookings  14 Add expense  15 Expense report
+16 Full report  17 Save text  18 Load text
+19 Save destination binary  20 Load destination binary
+21 Display all records
+0 Exit
+Choice: Destination ID: Name: Location: Category: Visit days: Estimated cost: Destination added.
+
+=== TRAVEL ITINERARY MANAGEMENT ===
+1 Add destination  2 List destinations  3 Search destination
+4 Update destination  5 Register traveler  6 List travelers
+7 Create trip  8 List trips  9 Update trip status
+10 Add activity  11 List activities  12 Add booking
+13 List bookings  14 Add expense  15 Expense report
+16 Full report  17 Save text  18 Load text
+19 Save destination binary  20 Load destination binary
+21 Display all records
+0 Exit
+Choice: 
+ID | Name | Location | Category | Visit Days | Estimated Cost
+------------------------------------------------------------
+101 | Paris | France | City | 5 | Rs.1000.00
+
+=== TRAVEL ITINERARY MANAGEMENT ===
+1 Add destination  2 List destinations  3 Search destination
+4 Update destination  5 Register traveler  6 List travelers
+7 Create trip  8 List trips  9 Update trip status
+10 Add activity  11 List activities  12 Add booking
+13 List bookings  14 Add expense  15 Expense report
+16 Full report  17 Save text  18 Load text
+19 Save destination binary  20 Load destination binary
+21 Display all records
+0 Exit
+Choice: Traveler ID: Name: Contact: Travel preference: Traveler registered.
+
+=== TRAVEL ITINERARY MANAGEMENT ===
+1 Add destination  2 List destinations  3 Search destination
+4 Update destination  5 Register traveler  6 List travelers
+7 Create trip  8 List trips  9 Update trip status
+10 Add activity  11 List activities  12 Add booking
+13 List bookings  14 Add expense  15 Expense report
+16 Full report  17 Save text  18 Load text
+19 Save destination binary  20 Load destination binary
+21 Display all records
+0 Exit
+Choice: 
+ID | Name | Contact | Preference
+---------------------------------
+201 | Asha | 9876543210 | Sightseeing
+
+=== TRAVEL ITINERARY MANAGEMENT ===
+1 Add destination  2 List destinations  3 Search destination
+4 Update destination  5 Register traveler  6 List travelers
+7 Create trip  8 List trips  9 Update trip status
+10 Add activity  11 List activities  12 Add booking
+13 List bookings  14 Add expense  15 Expense report
+16 Full report  17 Save text  18 Load text
+19 Save destination binary  20 Load destination binary
+21 Display all records
+0 Exit
+Choice: Goodbye.
